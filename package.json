@@ -8,6 +8,6 @@
     "@govuk-prototype-kit/common-templates": "3.0.0",
     "govuk-frontend": "6.2.0",
     "govuk-prototype-kit": "13.20.1",
-    "radio-button-redirect": "^1.2.0"
+    "radio-button-redirect": "^1.2.1"
   }
 }
