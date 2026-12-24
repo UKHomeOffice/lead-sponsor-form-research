@@ -9,5 +9,8 @@
     "govuk-frontend": "6.6.0",
     "govuk-prototype-kit": "14.0.6",
     "jquery": "4.1.0"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
