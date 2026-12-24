@@ -8,7 +8,8 @@
     "@govuk-prototype-kit/common-templates": "3.0.1",
     "govuk-frontend": "6.6.0",
     "govuk-prototype-kit": "14.0.6",
-    "jquery": "4.1.0"
+    "jquery": "4.1.0",
+    "radio-button-redirect": "^1.2.1"
   },
   "engines": {
     "node": "22.x"
