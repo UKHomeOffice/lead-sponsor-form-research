@@ -20,7 +20,7 @@ Safe and legal research history
 {% block content %}
 
 <div class="govuk-grid-row">
-  <div class="govuk-grid-column-two-thirds">
+  <div class="govuk-grid-column-full">
 
     <h1 class="govuk-heading-l">
       <span class="govuk-caption-m">UCDA-4433</span>
@@ -47,53 +47,68 @@ Community sponsor application form
 
  <p>The lead sponsor is expected to complete this form on behalf of the community sponsor.</p>
 
-  <h2 class="govuk-heading-m">Miminum viable product (MVP)</h2>
+ </div>
+ </div>
 
+  <h2 class="govuk-heading-m">Minimum viable product (MVP)</h2>
 
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-full">
 <table class="govuk-table">
   <caption class="govuk-table__caption govuk-table__caption--m">Screen hosted on gov.uk domain</caption>
   
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Screen</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Screen</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th> 
+      <th scope="col" class="govuk-table__header">Research outcome</th> 
     </tr>
   </thead>
   <tbody class="govuk-table__body">
 
     <tr class="govuk-table__row">
-      <th scope="row" class="govuk-table__header">Start</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/gov-start">start screen</a> used by the lead sponsor to complete the community sponsor application form.<td>
+      <td class="govuk-table__cell">Start</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/gov-start">start screen</a> used by the lead sponsor to complete the community sponsor application form.
+      <br><br><strong>Research finding - slide 30</strong><br>
+      One user didn't know where they would find their lead sponsor acreditation number.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
+
     </tr>
   </tbody>
   </table>
 
-
+</div>
+</div>
 
 <table class="govuk-table">
   <caption class="govuk-table__caption govuk-table__caption--m">GOV.UK form</caption>
   
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Lead sponsor details</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Lead sponsor details</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th>
+      <th scope="col" class="govuk-table__header">Research outcome</th>
     </tr>
   </thead>
   <tbody class="govuk-table__body">
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Sponsor organisation name</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/lead-spnr-details/org-name">lead sponsor adds their name </a>.<td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/lead-spnr-details/org-name">lead sponsor adds their name </a>.</td>
+     <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>   
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Sponsor accrediation number</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/lead-spnr-details/accred-nbr">sponsor's accrediation number</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>   
+   
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Organisation</th>
       <td class="govuk-table__cell">The user selects the <a href="app-community-spnr/grp-details/route">organisation</a> wishing to sponsor a refugee.</td>
+       <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>   
     </tr>
   </tbody>
   </table>
@@ -101,8 +116,9 @@ Community sponsor application form
   <table class="govuk-table">  
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Community group details</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Community group details</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th>
+       <th scope="col" class="govuk-table__header">Research outcome</th>
     </tr>
   </thead>
   <tbody class="govuk-table__body">
@@ -111,22 +127,29 @@ Community sponsor application form
       <th scope="row" class="govuk-table__header">
         <span class="govuk-caption-m">CS001</span>Name</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/grp-name">name of the organisation</a> sponsoring the refugee.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>   
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header"><span class="govuk-caption-m">AR001</span>Application</th>
       <td class="govuk-table__cell">The sponsor needs to confirm if they have made a <a href="app-community-spnr/grp-details/first-app"> previous application</a>.</td>
-
+<td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>   
     <tr class="govuk-table__row">
-      <th scope="row" class="govuk-table__header">Group reference number</th>
-      <td class="govuk-table__cell">This <a href="app-community-spnr/grp-details/grp-ref-nbr">reference number</a> is required if the sponsor has made a previous application. It will ensure all their applications are linked.</td>
+      <th scope="row" class="govuk-table__header">Previous sponsoship</th>
+      <td class="govuk-table__cell">This <a href="app-community-spnr/grp-details/grp-ref-nbr">reference number</a> is required if the sponsor has made a previous application. It will ensure all their applications are linked.
+      <br><br><strong>Research finding - slide 31</strong><br>
+      One user didn't know if a form reference number from a previous sponsorship application was for any sponsorship scheme, or just for Safe and legal.</td>
+     <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td> 
     </tr>
 <!--group member 1-->
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">
         <span class="govuk-caption-m">CS002</span>
         Group member name (1 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/name">name</a> of a group member</a>.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/name">name</a> of a group member</a>.<br><br><strong>Research finding - slide 27</strong><br>
+      One user attempted to enter multiple pieces of information into a field intended for a single response, suggesting the expected input was not clear.<br> <br>
+    The purpose of recording community group members isn't clear to all users. Although the hint text states that the five members should be those who will have the most contact with the refugee or family, some users instead selected people with speecific roles such as Safeguarding lead. </td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td> 
     </tr>
 
     <tr class="govuk-table__row">
@@ -134,106 +157,145 @@ Community sponsor application form
         <span class="govuk-caption-m">CS003</span>
         Group member dob (1 of 5)</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/dob">date of birth</a>  of the named group member.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">
         <span class="govuk-caption-m">CS003</span>
         Group member nationality (1 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/nationality">nationality</a> of the named group member.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/nationality">nationality</a> of the named group member.
+      <br><br><strong>Research finding - slide 33</strong><br>
+      Some users were unsure whether there were nationality restrictions for Community sponsor group members. As the form allowed the nationality to be selected without showing an error, they assumed it was permitted.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Identity checked (1 of 5)</th>
       <td class="govuk-table__cell">The user is required to indicate <a href="app-community-spnr/grp-details/key-ctcs/ctc-1/chks">the type of identity document</a> they used to confirm the group member's identity. <br><br>This will help case workers to find and confirm the group member's immigration status.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
   
 <!--group member 2-->  
 
 <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header"><span class="govuk-caption-m">CS003</span>Group member name (2 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/name">name</a> of a group member</a>.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/name">name</a> of a group member</a>.
+      <br><br><strong>Research finding - slide 27</strong><br>
+      One user attempted to enter multiple pieces of information into a field intended for a single response, suggesting the expected input was not clear.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header"> <span class="govuk-caption-m">CS003</span>Group member dob (2 of 5)</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/dob">date of birth</a>  of the named group member.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header"><span class="govuk-caption-m">CS003</span>Group member nationality (2 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/nationality">nationality</a> of the named group member. </td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/nationality">nationality</a> of the named group member. 
+      <br><br><strong>Research finding - slide 33</strong><br>
+      Some users were unsure whether there were nationality restrictions for Community sponsor group members. As the form allowed the nationality to be selected without showing an error, they assumed it was permitted.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Identity checked (2 of 5)</th>
       <td class="govuk-table__cell">The user is required to indicate <a href="app-community-spnr/grp-details/key-ctcs/ctc-2/chks">the type of identity document</a> they used to confirm the group member's identity.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
 <!--group member 3-->
 
 <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member name (3 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/name">name</a> of a group member</a>.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/name">name</a> of a group member</a>.
+        <br><br><strong>Research finding - slide 27</strong><br>
+      One user attempted to enter multiple pieces of information into a field intended for a single response, suggesting the expected input was not clear.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member dob (3 of 5)</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/dob">date of birth</a>  of the named group member.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member nationality (3 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/nationality">nationality</a> of the named group member.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/nationality">nationality</a> of the named group member.
+      <br><br><strong>Research finding - slide 33</strong><br>
+      Some users were unsure whether there were nationality restrictions for Community sponsor group members. As the form allowed the nationality to be selected without showing an error, they assumed it was permitted.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Identity checked (3 of 5)</th>
       <td class="govuk-table__cell">The user is required to indicate <a href="app-community-spnr/grp-details/key-ctcs/ctc-3/chks">the type of identity document</a> they used to confirm the group member's identity.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
 <!--group member 4-->
 
 <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member name (4 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/name">name</a> of a group member</a>.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/name">name</a> of a group member</a>.
+       <br><br><strong>Research finding - slide 27</strong><br>
+      One user attempted to enter multiple pieces of information into a field intended for a single response, suggesting the expected input was not clear.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
+      
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member dob (4 of 5)</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/dob">date of birth</a>  of the named group member.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member nationality (4 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/nationality">nationality</a> of the named group member.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/nationality">nationality</a> of the named group member.
+      <br><br><strong>Research finding - slide 33</strong><br>
+      Some users were unsure whether there were nationality restrictions for Community sponsor group members. As the form allowed the nationality to be selected without showing an error, they assumed it was permitted.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Interate content</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Identity checked (4 of 5)</th>
       <td class="govuk-table__cell">The user is required to indicate <a href="app-community-spnr/grp-details/key-ctcs/ctc-4/chks">the type of identity document</a> they used to confirm the group member's identity.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <!--group member 5-->
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member name (5 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/name">name</a> of a group member</a>.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/name">name</a> of a group member</a>.
+        <br><br><strong>Research finding - slide 27</strong><br>
+      One user attempted to enter multiple pieces of information into a field intended for a single response, suggesting the expected input was not clear.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member dob (5 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/dob">date of birth</a>  of the named group member.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/dob">date of birth</a>  of the named group member.
+      </td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Group member nationality (5 of 5)</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/nationality">nationality</a> of the named group member.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/nationality">nationality</a> of the named group member.
+      <br><br><strong>Research finding - slide 33</strong><br>
+      Some users were unsure whether there were nationality restrictions for Community sponsor group members. As the form allowed the nationality to be selected without showing an error, they assumed it was permitted.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Identity checked (5 of 5)</th>
       <td class="govuk-table__cell">The user is required to indicate <a href="app-community-spnr/grp-details/key-ctcs/ctc-5/chks">the type of identity document</a> they used to confirm the group member's identity.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
  </tbody>
   </table>
@@ -244,29 +306,43 @@ Community sponsor application form
       <table class="govuk-table">  
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Emergency contacts</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Emergency contacts</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th>
+      <th scope="col" class="govuk-table__header">Research outcome</th>
     </tr>
   </thead>
   <tbody class="govuk-table__body">
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">1st name</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-1/name">name</a> of the first emergency contact.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-1/name">name</a> of the first emergency contact.<br><br><strong>Research finding - slide 34 & 35</strong><br>
+      Some users were unclear who to provide as emergency contacts, selecting people in key roles, such as a Safeguarding Lead, rather than thoses with the closest contact with the refugee or family.
+    <br><br>One user found the term "your group" confusing, interpreting it to mean the Lead Sponsor Organisation when the question was requesting emergency contact details of the Community Sponsor group.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Contact number</th>
-      <td class="govuk-table__cell">The first emergency <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-1/phone">mobile number</a>.</td>
+      <td class="govuk-table__cell">The first emergency <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-1/phone">mobile number</a>.
+      <br><br><strong>Research finding - slide 36</strong><br>
+      One user expected the phone number field to use the UK country code format (+44) and was unsure how the number should be entered.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>    
     </tr>
 
           <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">2nd name</th>
-      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-2/name">name</a> of the second emergency contact.</td>
+      <td class="govuk-table__cell">The <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-2/name">name</a> of the second emergency contact.
+      <br><br><strong>Research finding - slide 34 & 35</strong><br>
+      Some users were unclear who to provide as emergency contacts, selecting people in key roles, such as a Safeguarding Lead, rather than thoses with the closest contact with the refugee or family.
+    <br><br>One user found the term "your group" confusing, interpreting it to mean the Lead Sponsor Organisation when the question was requesting emergency contact details of the Community Sponsor group.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Contact number</th>
-      <td class="govuk-table__cell">The second emergency <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-2/phone">mobile number</a>.</td>
+      <td class="govuk-table__cell">The second emergency <a href="app-community-spnr/grp-details/key-ctcs/emerg-ctc-2/phone">mobile number</a>.
+      <br><br><strong>Research finding - slide 36</strong><br>
+      One user expected the phone number field to use the UK country code format (+44) and was unsure how the number should be entered.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content</strong></td>
     </tr>
   </tbody>
 </table>
@@ -276,65 +352,110 @@ Community sponsor application form
 <table class="govuk-table">  
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Assessments</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Assessments</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th>
+      <th scope="col" class="govuk-table__header">Research outcome</th>
     </tr>
   </thead>
   <tbody class="govuk-table__body">
 
     <tr class="govuk-table__row">
-      <th scope="row" class="govuk-table__header">Suitability</th>
-      <td class="govuk-table__cell">The user asked how they have assessed <a href="app-community-spnr/assessments/suitability">the community group is suitable</a>  to support a refugee.</td> 
+      <th scope="row" class="govuk-table__header">Suitability and background checks</th>
+      <td class="govuk-table__cell">The user asked how they have assessed <a href="app-community-spnr/assessments/background-chks">the community group is suitable</a>  to support a refugee.
+
+      <br><br><strong>Research finding from end user - slide 28</strong><br>
+      Users used the size of the text box to judge how much details was expected, with most opting for brief summaries or bullet points.
+      <br><br>
+      <strong>Comment</strong><br>
+      The size of the text box cannot be changed. This is a constraint of using gov.uk forms.
+      <br><br>
+      They were also unclear whether they should summarise their checks and plans, provide supporting evidence, or simply confirm that the required checks had been completed.
+      <br><br><strong>Research finding from case worker - slide 17</strong><br>
+      Most responses were rated as 'insufficient evidence' or 'could not assess based based on this information'. If the form is not iterated, there is a high risk of the Home Office receiving poor-quality or insufficient information first time, leading to additional casework and a less efficient service.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--orange">gov.uk forms constraint</strong><br><br><strong class="govuk-tag govuk-tag--red">Interate content</strong></td> 
+    </tr>
+
+     <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header">Safeguarding</th>
+      <td class="govuk-table__cell">The user is asked what <a href="app-community-spnr/assessments/suitability">safeguarding checks</a> have been completed.
+      
+      <br><br><strong>Research finding - slide 29</strong><br>
+      No users noticed the help link at the bottom of the screen, even when they encountered uncertainty at the point where help was available meaning the existing route to Home Office support was easy to miss.
+    
+    <br><br><strong>Comment</strong><br>
+      The design of the gov.uk form help link cannot currently be changed.
+    
+    <br><br><strong>Research finding - slide 37</strong><br>
+      The distinction between questions on suitability and background checks and safeguaarding check was unclear. Users had already referred to DBS checks when answering the previous question and were then unsure what additional informatioon the safeguarding question required.</td>
+
+      
+      
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--orange">gov.uk form constraint</strong><br><br>
+      <strong class="govuk-tag govuk-tag--red"> Iterate content</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Funding</th>
       <td class="govuk-table__cell">This question enables us to understand if <a href="app-community-spnr/assessments/funds-avail">they have funding</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Funding plans</th>
       <td class="govuk-table__cell">If the sponsor does not yet have funding we need them to advise <a href="app-community-spnr/assessments/funds-plan">how they will get the necessary funds</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Funds available</th>
       <td class="govuk-table__cell">The user provides <a href="app-community-spnr/assessments/funds-details"> details of their funds</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
        <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Accommodation</th>
-      <td class="govuk-table__cell">This question enables us to understand if <a href="app-community-spnr/assessments/accom-avail">they have arranged accommodation</a>.</td> 
+      <td class="govuk-table__cell">This question enables us to understand if <a href="app-community-spnr/assessments/accom-avail">they have arranged accommodation</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td> 
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Accommodation plans</th>
-      <td class="govuk-table__cell">If the sponsor does not yet have accommodation arranged we need to understand <a href="app-community-spnr/assessments/accom-plan">their plans for securing some</a>.</td> 
+      <td class="govuk-table__cell">If the sponsor does not yet have accommodation arranged we need to understand <a href="app-community-spnr/assessments/accom-plan">their plans for securing some</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td> 
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Accommodation address</th>
       <td class="govuk-table__cell">If the sponsor has arranged accommodation they are asked to provide <a href="app-community-spnr/assessments/accom-address"> the address</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Accommodation suitability</th>
       <td class="govuk-table__cell">If a sponsor has secured accommodation they are required to <a href="app-community-spnr/assessments/accom-details"> advise how they assessed it as being suitable</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
    
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Refugee support</th>
-      <td class="govuk-table__cell">The lead sponsor needs to explain<a href="app-community-spnr/assessments/connection-link"> why the community group is a suitable sponsor</a>.</td> 
+      <td class="govuk-table__cell">The lead sponsor needs to explain<a href="app-community-spnr/assessments/connection-link"> why the community group is a suitable sponsor</a>.
+      
+      <br><br><strong>Research finding - slide 38</strong><br>
+      Users found this question too broad and were unsure what to include. Some wanted it broken into specific areas, although funding, accommodation and safeguarding are already covered later in the form. <br><br>
+      If this questioon is intended to capture wider practical suitability, such as how well placed the group is to help the refugee or family integrate into the community, this was not clear.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Interate content</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Concerns</th>
       <td class="govuk-table__cell">The lead sponsor needs to confirm if<a href="app-community-spnr/assessments/concerns-support"> they have any concerns about the community group's ability to support the refugee</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
       <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Support for concens</th>
       <td class="govuk-table__cell">The lead sponsor needs to explain<a href="app-community-spnr/assessments/concerns"> how any concerns they have will be managed</a>.</td> 
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
       </tbody>
@@ -346,8 +467,9 @@ Community sponsor application form
  <table class="govuk-table">  
   <thead class="govuk-table__head">
     <tr class="govuk-table__row">
-      <th scope="col" class="govuk-table__header">Refugee</th>
-      <th scope="col" class="govuk-table__header">Description</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-one-quarter">Refugee</th>
+      <th scope="col" class="govuk-table__header govuk-!-width-three-quarters">Description</th>
+      <th scopt="col" class="govuk-table__header">Research outcome</th>
     </tr>
   </thead>
   <tbody class="govuk-table__body">
@@ -355,50 +477,62 @@ Community sponsor application form
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Type of refugee</th>
       <td class="govuk-table__cell">To collect the appropiate details we need to know if <a href="app-community-spnr/refugee/type">the beneficiary is an individual or family of refugees</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Name  of single refugee applicant</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/refugee/indiv-dob">individual's name is required</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Date of birth for single refugee applicant</th>
       <td class="govuk-table__cell">The <a href="app-community-spnr/refugee/indiv-dob">individual's date of birth</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Name of family member applicant</th>
       <td class="govuk-table__cell">It is expected <a href="app-community-spnr/refugee/family-name1">the main applicant will</a> complete this field.<br><br>This field will be repeated to enable up to 4 family members to add their details.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Family member date of birth</th>
       <td class="govuk-table__cell">It is expected <a href="app-community-spnr/refugee/family-dob1">main applicant's date of birth</a> is added.<br><br>This field will be repeated to enable up to 4 family members to add their details.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Family members exceeded</th>
       <td class="govuk-table__cell">It is not possible to add more that 4 family members. If a 5th family is required, the user is advised <a href="app-community-spnr/refugee/family-max">the maximum number of family members has been reached</a>. They are advised the case worker team will contact them for the additional information.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
      <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Connection with the refugee</th>
       <td class="govuk-table__cell">The  needs to <a href="app-community-spnr/refugee/know-refugee">explain how the community group became aware of the refugee</a> and if they had any exiasting connection with the.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Check answers</th>
-      <td class="govuk-table__cell">Displayed when all the questions have been answered. <br><br>The user is able to <a href="app-community-spnr/check-answers">check the answers and submit the form</a>. The user is given the option to change any of their answers before submitting the form.</td>
+      <td class="govuk-table__cell">Displayed when all the questions have been answered. <br><br>The user is able to <a href="app-community-spnr/check-answers">check the answers and submit the form</a>. The user is given the option to change any of their answers before submitting the form.
+      <br><br><strong>Research finding - slide 39</strong><br>
+      Users only discovered at the declarion that they would need to complete a second form and inform the local authority. These next steps had not been made clear earlier in the process.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--red">Iterate content and policy guidance</strong></td>
     </tr>
 
     <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header"><span class="govuk-caption-m">AR002</span>Confirmation</th>
       <td class="govuk-table__cell">Screen displayed when <a href="app-community-spnr/confirmation">the user submits the form</a>.</td>
+      <td class="govuk-table__cell"><strong class="govuk-tag govuk-tag--green">No issues</strong></td>
     </tr>
 
   </tbody>
 </table>
+
   </div>
 </div>
 
